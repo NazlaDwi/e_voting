@@ -30,6 +30,6 @@ e_voting/
 3. Ikuti menu navigasi untuk menggunakan aplikasi.
 
 ## Dibuat oleh:
-- [Nama Mahasiswa]
-- [NIM]
-- [Kelas]
+- [Nazla Dwi Ananda]
+- [20250040101]
+- [TI25G]

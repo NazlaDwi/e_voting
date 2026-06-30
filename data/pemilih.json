@@ -4,5 +4,11 @@
         "nama": "Nazla",
         "jurusan": "Informatika",
         "sudah_memilih": false
+    },
+    {
+        "id": "PM002",
+        "nama": "Marisa",
+        "jurusan": "Informatika",
+        "sudah_memilih": false
     }
 ]
